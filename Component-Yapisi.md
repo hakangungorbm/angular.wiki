@@ -37,3 +37,11 @@ Oluşturduğumuz componentin .ts dosyasının içi örnek(profil isminde bir com
 `}`
 
 **Not:** Dikkat ederseniz biz component oluştururken “profil” adını vermiştik. Angular CLI verdiğimiz component adını otomatik biçimlendirerek, verdiğimiz adın **baş harfi büyük olacak şekilde** ve sonuna **‘Component’** etiketini ekleyerek (ProfilComponent ismiyle) componenti oluşturmuştur.
+
+Not: Burada dikkat ederseniz oluşturduğumuz component içerisine **‘@angular/core’** içerisinden **“Component”** ve **“OnInit”** paketleri import edilmiştir.
+
+Componentimizin class yapısına bakarsak eğer **“OnInit”** sınıfından implement edilmiştir. Burada **OnInit bir page load mantığında çalışan eventtır** diyebiliriz. **Yani Angular projesinin life cycle sürecindeki load eventıdır.**
+
+**ÖNEMLİ:**
+
+Ayrıca oluşturduğumuz componentin **‘selector’ özelliği “app-profil” olarak atanmıştır.** Bu selector değeri sayesinde ilgili componenti istediğimiz alanda kullanabileceğiz. Bu componenti çağırırken **“app-profil”** ismiyle çağıracağız.
