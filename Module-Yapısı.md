@@ -2,3 +2,5 @@ Angular, bir tek sayfa üzerinde etkileşim sağlayabilmemiz için birbirinden b
 
 İşte farklı yapıları/bölümleri/parçaları vs. bir arada tutma ya da bir araya getirme görevini icra eden mekanizmamız modül yapısıdır.
 
+
+Modül; Componentleri, servisleri vs bir araya getiren ve etkileşimlerini sağlayan ana mimaridir.
