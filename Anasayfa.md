@@ -42,37 +42,47 @@ Unit teslerin ve diğer testlerin konfigürasyonuyla ilgili dosyaları içerir.
 
 Node.js aracılığıyla indirilen paketleri içerir.
 
+**.editorconfig**
+
+Editörle ilgili temel konfigürasyonları barındırır.
+
+**angular.json**
+
+CLI hizmet ve test araçları, yapılandırma seçeneklerini içeren çalışma alanındaki tüm projeler için CLI yapılandırma varsayılan TSLint . 
+
+**package.json**
+
+NPM ile indirilen paketleri tutar. Projenin dependency leri ve ana scriptler burada tanimlanir.
+
+**package-lock.json**
+
+Bu dosya aslında package.json içinde yüklemek istediğimiz tüm paketleri şifreli bir şekilde saklıyor ve her npm install komutu yazıldığında eğer paket burada yazmıyor ise paketi yeniden indiriyor.
+
+**tsconfig.json**
+
+TypeScript compiler konfigürasyonunu tutar.
+
 **src**
 
 Uygulamanın dosyaları bu klasörde mevcuttur. Önemlidir. Bizim çalışmalarımızın %95’i bu klasör içerisinde ceyran edecektir.
 
 _src klasörü içerisindeki dosya ve klasörleri aşağıda tek tek tanımlamaktayız._
 
-**app**
-
-Bu klasörle ilgili bir sonraki yazımızda daha detaylı bir değerlendirmede bulunacağız.
-
-**assets**
+**src/assets**
 
 Uygulamayla ilgili tüm varlıklar(sass, css, image vs.) burada bulunmaktadır.
 
-**environments**
+**src/environments**
 
-Geliştirme ve yayına alma ortamıyla ilgili konfigürasyonu barındırır.
+Geliştirme ve yayına alma ortamıyla ilgili konfigürasyonu barındırır. Belirli hedef ortamlar için yapılandırma seçeneklerini içerir. Varsayılan olarak adlandırılmamış bir standart geliştirme ortamı ve bir üretim ortamı vardır. Ek hedef ve çevre yapılandırmaları tanımlayabilirsiniz.
 
-_environment.ts_
-Geliştirme ortamı için konfigürasyonu sağlar.
-
-_environment.prod.ts_
-Yayın ortamı için konfigürsayonu sağlar.
-
-**index.html**
+**src/index.html**
 
 Temel geliştirme sayfamızdır. Bu sayfa içinde **<app-root> </app-root>**  temel direktifi direktifini barındırmaktadır.
 
-**main.ts**
+**src/main.ts**
 
-Uygulamanın giriş noktası. Program.cs’si diyebiliriz. Uygulamanın compiler edilmesinden tutunda hangi modülün ana modül olarak ayarlanacağı bu yapı içerisinde belirtilir.
+Uygulamanın ana giriş noktasıdir. Program.cs’si diyebiliriz. Uygulamanın compiler edilmesinden tutunda hangi modülün ana modül olarak ayarlanacağı bu yapı içerisinde belirtilir.
 
 İçeriği örnek şu şekle benzeyebilir:
 
@@ -88,18 +98,37 @@ platformBrowserDynamic().bootstrapModule(AppModule)
 
 Yukarıdaki kod bloğuna göz atarsanız eğer “AppModule” isimli modülün başlangıç modülü olduğu belirtilmiştir. Tabi bu “AppModule” isimli modül, “src” -> “app” kombinasyonu içerisinde bulunmaktadır.
 
-**polyfills.ts**
+**src/polyfills.ts**
 
 Uygulamadan önce tarayıcıya yüklenecek olan “polyfills” listesini tutmaktadır. Uygulamanın farklı tarayıcılarda olası desteklenmeme durumlarında devreye girmektedir.
 
-**.editorconfig**
+**src/tsconfig.app.json ve src/tsconfig.spec.json**
 
-Editörle ilgili temel konfigürasyonları barındırır.
+TypeScript ve Angular template compiler seçenekleri de dahil olmak üzere çalışma alanındaki uygulamalar için varsayılan TypeScript yapılandırması.
 
-**package.json**
+## Src/App Klasörü ve İçeriği :
 
-NPM ile indirilen paketleri tutar.
+**src/app/app.component.ts**
 
-**tsconfig.json**
+AppComponent Adında uygulamanın kök bileşeninin mantığını tanımlar . Bu kök bileşenle ilişkilendirilen görünüm , uygulamanıza bileşenler ve hizmetler eklerken görünüm hiyerarşisinin kökü olur .
 
-TypeScript compiler konfigürasyonunu tutar.
+**src/app/app.component.html**
+
+AppComponent Kökle ilişkilendirilmiş HTML şablonunu tanımlar .
+
+**src/app/app.component.css**
+
+AppComponent Kök için temel CSS stil sayfasını tanımlar .
+
+**src/app/app.component.spec.ts**
+
+AppComponent Kök için birim testi tanımlar .
+
+**src/app/app.module.ts**
+
+Angular’a uygulamanın nasıl birleştirileceğini söyleyen AppModule adlı kök modülünü tanımlar . Uygulamaya daha fazla bileşen ekledikçe, burada bildirilmeleri gerekir. Ayrıca bu kısım @NgModule’den türetilmiş olması gereklidir.
+
+
+
+
+
