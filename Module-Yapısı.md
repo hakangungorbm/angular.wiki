@@ -48,3 +48,13 @@ import { ProductComponent } from './product/product.component';
 satırı **product** dizininde bulunan **product componenti** içinden **ProductComponent class** ını import et demek anlamına gelir. **declarations **içerisinede eklenir bu componentin adı. Uygulamamız bu sayede şunu anlıyor. Ben bu **AppModule ** modülü içerisinde **ProductComponent ** i kullanacağım diyor.
 
 Product component içindeki **‘selector’** tag ına tanımlanan **<app-product></app-product>**  selectorunu projemizin istedigimiz herhangi bir yerinde kullanabiliriz.
+
+Yukarıda bulunan:
+
+`imports: [ BrowserModule ],`
+
+satırında ise bu modül içerisinde kullanacağımız başka modülleri import ederiz. Oda aynı şekilde sayfanın en başında:
+
+`import { BrowserModule } from '@angular/platform-browser';`
+
+satırı ile import edilmiştir. Bu angular ın başka bir modülüdür ve bu modül içine import edilmiştir.
