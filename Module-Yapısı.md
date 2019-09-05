@@ -4,3 +4,7 @@ Angular, bir tek sayfa üzerinde etkileşim sağlayabilmemiz için birbirinden b
 
 
 Modül; Componentleri, servisleri vs bir araya getiren ve etkileşimlerini sağlayan ana mimaridir.
+
+Bir angular uygulaması temel anlamda modülü tanır. Modül ise componenti tanır.
+
+Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir dosya var.
