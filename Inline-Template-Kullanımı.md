@@ -16,11 +16,15 @@ Normal bir componentin şablonunda:
 
 selector: 'app-profil',
 
-templateUrl: `
+templateUrl:
+
+`
 
 <p>{{name}}</p>
 <p>{{surname}}</p>
+
 `,
+
 styleUrls: ['./profil.component.css']
 
 })
