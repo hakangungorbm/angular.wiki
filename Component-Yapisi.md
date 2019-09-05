@@ -45,3 +45,19 @@ Componentimizin class yapısına bakarsak eğer **“OnInit”** sınıfından i
 **ÖNEMLİ:**
 
 Ayrıca oluşturduğumuz componentin **‘selector’ özelliği “app-profil” olarak atanmıştır.** Bu selector değeri sayesinde ilgili componenti istediğimiz alanda kullanabileceğiz. Bu componenti çağırırken **“app-profil”** ismiyle çağıracağız.
+
+ÖRNEK:
+
+`<app-profil></app-profil>`
+ 
+`<div style="text-align:center">`
+
+  `<h1>`
+
+    `Welcome to {{ title }}!`
+
+  `</h1>`
+
+  `<img width="300" alt="Angular Logo" src="angular4.png">`
+
+`</div>`
