@@ -36,4 +36,4 @@ Oluşturduğumuz componentin .ts dosyasının içi örnek(profil isminde bir com
 
 `}`
 
-**Not: ** Dikkat ederseniz biz component oluştururken “profil” adını vermiştik. Angular CLI verdiğimiz component adını otomatik biçimlendirerek, verdiğimiz adın **baş harfi büyük olacak şekilde** ve sonuna **‘Component’** etiketini ekleyerek (ProfilComponent ismiyle) componenti oluşturmuştur.
+**Not:** Dikkat ederseniz biz component oluştururken “profil” adını vermiştik. Angular CLI verdiğimiz component adını otomatik biçimlendirerek, verdiğimiz adın **baş harfi büyük olacak şekilde** ve sonuna **‘Component’** etiketini ekleyerek (ProfilComponent ismiyle) componenti oluşturmuştur.
