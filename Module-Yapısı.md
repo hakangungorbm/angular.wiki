@@ -13,9 +13,17 @@ Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir 
 
 `import { BrowserModule } from '@angular/platform-browser';`
 
+`import { ProductComponent } from './product/product.component';`
+
 `@NgModule({`
 
-  `imports:      [ BrowserModule ],`
+  `imports: [ 
+
+            `BrowserModule,`
+
+            `ProductComponent`
+
+   `],`
 
   `providers:    [ Logger ],`
 
@@ -32,3 +40,9 @@ Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir 
 Ana modülümüzdür Angular’a uygulamanın nasıl birleştirileceğini söyleyen **AppModule** adlı kök modülünü tanımlar . 
 
 Uygulamaya daha fazla bileşen ekledikçe, burada bildirilmeleri gerekir. Ayrıca bu kısım **@NgModule**’den türetilmiş olması gereklidir.
+
+Yukarıda bulunan:
+
+import { ProductComponent } from './product/product.component';
+
+satırı **product** dizininde bulunan **product componenti** içinden **ProductComponent class** ını import et demek anlamına gelir.
