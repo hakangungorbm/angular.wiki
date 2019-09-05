@@ -10,6 +10,6 @@ komutu kullanılır. Bu komutla "app" klasörü altına [Component Adı] adında
 
 Bir komponent ana olurak bir .html bir .ts ve bir .sass dosyasından oluşur.
 
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjX5YeBybnkAhUEr6QKHdjwD1sQjRx6BAgBEAQ&url=https%3A%2F%2Fhelpmecoder.com%2F2019%2F05%2F12%2Fangular-project-structure%2F&psig=AOvVaw14MjwCVYydxanuTbPuvi9w&ust=1567768952994004)
+![](https://helpmecoder.com/wp-content/uploads/2019/05/AngularFlow-1-1024x466.png)
 
 Not: componenti eklediğimizde arkaplanda component ana modülümüzün barındırıldığı **“app.module.ts”** dosyasına import edilecek ve **NgModule** içerisine deklare edilecektir.
