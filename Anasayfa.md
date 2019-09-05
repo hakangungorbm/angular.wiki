@@ -53,6 +53,7 @@ _src klasörü içerisindeki dosya ve klasörleri aşağıda tek tek tanımlamak
 Bu klasörle ilgili bir sonraki yazımızda daha detaylı bir değerlendirmede bulunacağız.
 
 **assets**
+
 Uygulamayla ilgili tüm varlıklar(sass, css, image vs.) burada bulunmaktadır.
 
 **environments**
