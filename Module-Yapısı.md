@@ -7,4 +7,24 @@ Modül; Componentleri, servisleri vs bir araya getiren ve etkileşimlerini sağl
 
 Bir angular uygulaması temel anlamda modülü tanır. Modül ise componenti tanır.
 
-Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir dosya var.
+Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir dosya var. Bu bizim ana modülümüzdür. İçeriği ortalama olarak:
+
+`import { NgModule }      from '@angular/core';`
+
+`import { BrowserModule } from '@angular/platform-browser';`
+
+`@NgModule({`
+
+  `imports:      [ BrowserModule ],`
+
+  `providers:    [ Logger ],`
+
+  `declarations: [ AppComponent ],`
+
+  `exports:      [ AppComponent ],`
+
+  `bootstrap:    [ AppComponent ]`
+
+`})`
+
+`export class AppModule { }`
