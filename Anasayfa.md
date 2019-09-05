@@ -78,7 +78,7 @@ Uygulamadan önce tarayıcıya yüklenecek olan “polyfills” listesini tutmak
 
 TypeScript ve Angular template compiler seçenekleri de dahil olmak üzere çalışma alanındaki uygulamalar için varsayılan TypeScript yapılandırması.
 
-## Src/App Klasörü ve İçeriği :
+## src/app klasörü ve içeriği :
 
 **src/app/app.component.ts**
 
