@@ -45,4 +45,6 @@ Yukarıda bulunan:
 
 import { ProductComponent } from './product/product.component';
 
-satırı **product** dizininde bulunan **product componenti** içinden **ProductComponent class** ını import et demek anlamına gelir. **declarations **içerisinede eklenir bu componentin adı. Uygulamamız bu sayede şunu anlıyor. Ben bu **AppModule ** modülü içerisinde **ProductComponent **i kullanacağım diyor.
+satırı **product** dizininde bulunan **product componenti** içinden **ProductComponent class** ını import et demek anlamına gelir. **declarations **içerisinede eklenir bu componentin adı. Uygulamamız bu sayede şunu anlıyor. Ben bu **AppModule ** modülü içerisinde **ProductComponent ** i kullanacağım diyor.
+
+Product component içindeki **‘selector’** tag ına tanımlanan **<app-product></app-product>**  selectorunu projemizin istedigimiz herhangi bir yerinde kullanabiliriz.
