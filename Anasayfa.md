@@ -58,15 +58,24 @@ Uygulamanın ana giriş noktasıdir. Program.cs’si diyebiliriz. Uygulamanın c
 
 İçeriği örnek şu şekle benzeyebilir:
 
-import { enableProdMode } from '@angular/core';
-import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
-import { AppModule } from './app/app.module';
-import { environment } from './environments/environment';
-if (environment.production) {
-  enableProdMode();
-}
-platformBrowserDynamic().bootstrapModule(AppModule)
-  .catch(err => console.log(err));
+`import { enableProdMode } from '@angular/core';`
+
+`import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';`
+
+`import { AppModule } from './app/app.module';`
+
+`import { environment } from './environments/environment';`
+
+`if (environment.production) {`
+
+  `enableProdMode();`
+
+`}`
+
+`platformBrowserDynamic().bootstrapModule(AppModule)`
+
+  `.catch(err => console.log(err));`
+
 
 Yukarıdaki kod bloğuna göz atarsanız eğer “AppModule” isimli modülün başlangıç modülü olduğu belirtilmiştir. Tabi bu “AppModule” isimli modül, “src” -> “app” kombinasyonu içerisinde bulunmaktadır.
 
@@ -82,19 +91,19 @@ TypeScript ve Angular template compiler seçenekleri de dahil olmak üzere çal�
 
 **src/app/app.component.ts**
 
-AppComponent Adında uygulamanın kök bileşeninin mantığını tanımlar . Bu kök bileşenle ilişkilendirilen görünüm , uygulamanıza bileşenler ve hizmetler eklerken görünüm hiyerarşisinin kökü olur .
+AppComponent adında uygulamanın ana komponentinin ana bilesenidir . Bu kök bileşenle ilişkilendirilen görünüm , uygulamanıza bileşenler ve hizmetler eklerken görünüm hiyerarşisinin kökü olur .
 
 **src/app/app.component.html**
 
-AppComponent Kökle ilişkilendirilmiş HTML şablonunu tanımlar .
+AppComponent ana komponentimizin HTML şablonunudur.
 
 **src/app/app.component.css**
 
-AppComponent Kök için temel CSS stil sayfasını tanımlar .
+AppComponent ana componentimizin CSS stil sayfasıdır.
 
 **src/app/app.component.spec.ts**
 
-AppComponent Kök için birim testi tanımlar .
+AppComponent ana componentimizin birim test sayfasıdır.
 
 **src/app/app.module.ts**
 
