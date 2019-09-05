@@ -64,3 +64,11 @@ Yukarıda bulunan:
 `bootstrap:    [ AppComponent ]`
 
 satırında ise **bu modülün başlangıç komponentinin** **AppComponent** olduğunu söyleriz. (Buradaki bootstrap i twitter bootstrap ile karıştırmayalım.)
+
+## main.ts
+
+Bu AppModule ın angular uygulamamızın başlangıç modülü (bootstrap module) olduğunu main.ts içerisindeki:
+
+`platformBrowserDynamic().bootstrapModule(AppModule) `
+
+satırı ile uygulamamıza söyleriz. Bu otomatik olarak gelir. 
