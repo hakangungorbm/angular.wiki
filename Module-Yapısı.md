@@ -28,3 +28,7 @@ Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir 
 `})`
 
 `export class AppModule { }`
+
+Ana modülümüzdür Angular’a uygulamanın nasıl birleştirileceğini söyleyen **AppModule** adlı kök modülünü tanımlar . 
+
+Uygulamaya daha fazla bileşen ekledikçe, burada bildirilmeleri gerekir. Ayrıca bu kısım **@NgModule**’den türetilmiş olması gereklidir.
