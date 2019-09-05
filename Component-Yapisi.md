@@ -35,3 +35,5 @@ Oluşturduğumuz componentin .ts dosyasının içi örnek(profil isminde bir com
   `ngOnInit() {}`
 
 `}`
+
+Not: Dikkat ederseniz biz component oluştururken “profil” adını vermiştik. Angular CLI verdiğimiz component adını otomatik biçimlendirerek, verdiğimiz adın baş harfi büyük olacak şekilde ve sonuna ‘Component’ etiketini ekleyerek componenti oluşturmuştur.
