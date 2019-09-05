@@ -34,7 +34,7 @@ Not: angular/cli kurulduktan sonra commond line da "ng" komutlari calismaya basl
 
 Angular bir projenin dosya ve klasörlerin ne işe yaradığına bakalım:
 
-**2e(End to End)**
+**e2e(End to End)**
 
 Unit teslerin ve diğer testlerin konfigürasyonuyla ilgili dosyaları içerir.
 
