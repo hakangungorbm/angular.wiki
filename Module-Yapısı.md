@@ -58,3 +58,9 @@ satırında ise bu modül içerisinde kullanacağımız başka modülleri import
 `import { BrowserModule } from '@angular/platform-browser';`
 
 satırı ile import edilmiştir. Bu angular ın başka bir modülüdür ve bu modül içine import edilmiştir.
+
+Yukarıda bulunan:
+
+`bootstrap:    [ AppComponent ]`
+
+satırında ise **bu modülün başlangıç komponentinin** **AppComponent** olduğunu söyleriz. (Buradaki bootstrap i twitter bootstrap ile karıştırmayalım.)
