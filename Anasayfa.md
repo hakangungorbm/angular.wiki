@@ -107,7 +107,10 @@ AppComponent ana componentimizin birim test sayfasıdır.
 
 **src/app/app.module.ts**
 
+Ana modülümüzdür
 Angular’a uygulamanın nasıl birleştirileceğini söyleyen AppModule adlı kök modülünü tanımlar . Uygulamaya daha fazla bileşen ekledikçe, burada bildirilmeleri gerekir. Ayrıca bu kısım @NgModule’den türetilmiş olması gereklidir.
+
+![](https://angular.io/generated/images/guide/architecture/compilation-context.png)
 
 
 
