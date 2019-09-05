@@ -1,4 +1,4 @@
-Component oluşturmak için:
+**Angular da temel bileşen component tir**. Her bir component birer class tan oluşur aslında. Component oluşturmak için:
 
 `ng g component [Component Adı]`
 
