@@ -38,7 +38,7 @@ TypeScript compiler konfigürasyonunu tutar.
 
 Uygulamanın dosyaları bu klasörde mevcuttur. Önemlidir. Bizim çalışmalarımızın %95’i bu klasör içerisinde ceyran edecektir.
 
-_src klasörü içerisindeki dosya ve klasörleri aşağıda tek tek tanımlamaktayız._
+## src klasörü ve içeriği
 
 **src/assets**
 
