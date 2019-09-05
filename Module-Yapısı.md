@@ -17,9 +17,9 @@ Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir 
 
 `@NgModule({`
 
-  `imports: [ 
+  `declarations: [ 
 
-            `BrowserModule,`
+            `AppComponent,`
 
             `ProductComponent`
 
@@ -27,7 +27,7 @@ Bir angular uygulamasında **app** dizini altında **app.module.ts** isimli bir 
 
   `providers:    [ Logger ],`
 
-  `declarations: [ AppComponent ],`
+  `imports: [ BrowserModule ],`
 
   `exports:      [ AppComponent ],`
 
@@ -45,4 +45,4 @@ Yukarıda bulunan:
 
 import { ProductComponent } from './product/product.component';
 
-satırı **product** dizininde bulunan **product componenti** içinden **ProductComponent class** ını import et demek anlamına gelir.
+satırı **product** dizininde bulunan **product componenti** içinden **ProductComponent class** ını import et demek anlamına gelir. **declarations **içerisinede eklenir bu componentin adı.
