@@ -1,14 +1,14 @@
 Normal bir componentin şablonunda:
 
-@Component({
+`@Component({`
 
-selector: 'app-profil',
+`selector: 'app-profil',`
 
-templateUrl: './profil.component.html',
+`templateUrl: './profil.component.html',`
 
-styleUrls: ['./profil.component.css']
+`styleUrls: ['./profil.component.css']`
 
-})
+`})`
 
 şeklinde bir tanımlama yapılır ve bu componentin .html inin **profil.component.html**  dosyası olduğu belirtilir. Biz bu .html dosyasını kullanmak yerine hemen bu satırda inline html tanımlayabiliriz. Bu tanımlamayı yaparken ecmascript teki **Template Literal** yapısını kullanırız ve yukarıdaki satırı şu şekilde değiştirebiliriz:
 
@@ -19,9 +19,8 @@ selector: 'app-profil',
 templateUrl: `
 
 <p>{{name}}</p>
-<h1>{{surname}}</h1>
+<p>{{surname}}</p>
 `,
-
 styleUrls: ['./profil.component.css']
 
 })
