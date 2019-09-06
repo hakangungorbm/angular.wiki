@@ -31,7 +31,7 @@ Başka bir örnek:
 
 Üstteki satırda şunu söylüyoruz.
 
-.ts dosyamızdaki component içerisinde tanımladığımız products değişkeninde bir veri varsa bu <h3> tag ı görünür olacak. Yok veri yoksa bu durumda <h3> tag ı görünmez olur.
+.ts dosyamızdaki component içerisinde tanımladığımız products değişkeninde bir veri varsa bu <h3> tagı görünür olacak. Yok veri yoksa bu durumda <h3> tag ı görünmez olur.
 
 `<h3 *ngIf="products; else noProduct">{{title}}</h3> `
 
