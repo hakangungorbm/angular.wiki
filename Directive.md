@@ -21,9 +21,34 @@ Angular bünyesinde bulunan bazı Structural directivler:
 
 Örnek Kullanım:
 
-<div *ngIf="result == success">Successfull</div>
+`<div *ngIf="result == success">Successfull</div>`
 
 componentimizde ‘result’ adında bir değişkenimiz olduğunu düşünürsek, bu değişkenimizin ‘success’ değerinde olması durumda div elamanımız sayfada görüntülenecektir aksi durumda sayfaya eklenmiyecek.
 
 ***ngFor** =  döngü ile html elemanları eklememizi sağlar.
+
 Örnek kullanımı :
+
+`<ul>`
+
+     `<li *ngFor="let item of items">{{item.name}}</li>`
+
+`</ul>`
+
+componentimizde **items **adında bir dizi olduğunu düşünürsek; bu dizi içinde var olan elemanların isimlerini tek tek listeliyecektir. Yani bildigimiz foreach döngüsü.
+
+**[ngSwitch]** = Bir değerin farklı koşullarına göre görüntülenme sağlayabiliriz.
+
+Örnek kullanımı :
+
+`<div [ngSwitch]="language">`
+
+  `<p   *ngSwitchCase="'TR'"> Merhaba!</p>`
+
+  `<p   *ngSwitchCase="'EN"> Hello!</p>`
+
+  `<p   *ngSwitchCase="'FR'"> Bonjour!</p>`
+
+`</div>`
+
+language değerine göre uygun olan koşulu gösterecektir.
