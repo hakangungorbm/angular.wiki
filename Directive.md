@@ -1,0 +1,15 @@
+Direktifler HTML attribute ve elementler ile ulaşılabilen yeniden kullanılabilir ve test edilebilir kod blokları oluşturmayı sağlar. Directive ler yardimiyla; DOM içindeki öğelere özel davranış eklemek için kendi yönergelerinizi tanımlayabilirsiniz.
+
+Directivler componentleri kapsar. Her bir component özünde bir direktiftir.
+
+Componentler, direktiflerin tüm özelliklerini barındırmakla birlikte aynı zamanda bir görünüme sahiptirler. Bu görünümden kasıt HTML arayüzüdür. Component html arayüzüne sahipken, direktifler html yapıları içerisinde kullanılan parçacıklardır. Aradaki farklardan biri budur.
+
+Bir diğer fark ise bir component sade ve sadece bir tane html arayüzü ile ilişkiliyken, direktifler birden fazla html arayüzünde sınırsız sayıda dom nesnesi ile kullanılabilmekte ya da bir başka deyişle ilişkilendirilebilmektedir.
+
+Angular da Directive ler 3 kısma ayrılır:
+
+1. Components
+
+2. Structural directives
+
+3. Attribute directives
