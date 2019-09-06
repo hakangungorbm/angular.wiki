@@ -25,6 +25,14 @@ Angular bünyesinde bulunan bazı Structural directivler:
 
 componentimizde ‘result’ adında bir değişkenimiz olduğunu düşünürsek, bu değişkenimizin ‘success’ değerinde olması durumda div elamanımız sayfada görüntülenecektir aksi durumda sayfaya eklenmiyecek.
 
+Başka bir örnek: 
+
+`<h3 *ngIf="products">{{title}}</h3> `
+
+Üstteki satırda şunu söylüyoruz.
+
+.ts dosyamızdaki component içerisinde tanımladığımız products değişkeninde bir veri varsa bu <h3> tag ı görünür olacak. Yok veri yoksa bu durumda <h3> tag ı görünmez olur.
+
 ***ngFor** =  döngü ile html elemanları eklememizi sağlar.
 
 Örnek kullanımı :
