@@ -2,11 +2,11 @@
 
 Dosyalara erişmek için yollar (İmport kullanırken)
 
-../src/...... -> şeklinde devam edenler bir üst dizindeki klasöre
+../src/...... -> şeklinde devam edenler **bir üst dizin** deki klasöre
 
-./src/......  -> şeklinde devam edenler aynı dizindeki klasöre
+./src/......  -> şeklinde devam edenler **aynı dizin** deki klasöre
 
-~/bootstrap/.... -> şeklinde devam edenler node_modules dizinine erişir.
+~/bootstrap/.... -> şeklinde devam edenler **node_modules dizini** ne erişir.
 
 
 Örnek: 
