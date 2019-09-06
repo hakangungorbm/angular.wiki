@@ -6,10 +6,15 @@ Componentler, direktiflerin tüm özelliklerini barındırmakla birlikte aynı z
 
 Bir diğer fark ise bir component sade ve sadece bir tane html arayüzü ile ilişkiliyken, direktifler birden fazla html arayüzünde sınırsız sayıda dom nesnesi ile kullanılabilmekte ya da bir başka deyişle ilişkilendirilebilmektedir.
 
-Angular da Directive ler 3 kısma ayrılır:
+Angular da Directive ler 2 kısma ayrılır:
 
-1. Components
+1. Structural directives
 
-2. Structural directives
+2. Attribute directives
 
-3. Attribute directives
+## Structural Directives 
+
+Bir html elemanına dinamik olarak başka html elemanlarının eklenmesi, ve kaldırılması gibi görevleri üstlenir.
+Angular bünyesinde bulunan bazı Structural directivler:
+
+**ngIf** =  Bir html elemanının koşula göre sayfaya eklenip eklenmemesi sağlanır.
