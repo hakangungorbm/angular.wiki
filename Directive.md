@@ -54,3 +54,15 @@ componentimizde **items **adında bir dizi olduğunu düşünürsek; bu dizi iç
 language değerine göre uygun olan koşulu gösterecektir.
 
 Direktifler başındaki *** (astiriks)** işaretleri, bu html elemanının arka planda <ng-template> tagı ile kaplanmasını sağlar bu tagın alanına göre neyin görüntülenip, görüntülenmeyeceğine karar verilir.
+
+## Attribute Directives
+
+Bir html elemanının görüntüsü ve davranışı değiştirmeye yarar. Angular bünyesinde bulunan bazı Attribute directivler:
+
+**NgStyle** = ilgili elemana koşul bazlı satır içi stiller belirtebiliriz.
+
+Örnek kullanımı :
+
+`<div [ngStyle]="myConditionalStyles">`
+   `content ... `
+`</div>`
