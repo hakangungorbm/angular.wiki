@@ -52,3 +52,5 @@ componentimizde **items **adında bir dizi olduğunu düşünürsek; bu dizi iç
 `</div>`
 
 language değerine göre uygun olan koşulu gösterecektir.
+
+Direktifler başındaki *** (astiriks)** işaretleri, bu html elemanının arka planda <ng-template> tagı ile kaplanmasını sağlar bu tagın alanına göre neyin görüntülenip, görüntülenmeyeceğine karar verilir.
