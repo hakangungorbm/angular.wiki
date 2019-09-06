@@ -52,6 +52,16 @@ Geliştirme ve yayına alma ortamıyla ilgili konfigürasyonu barındırır. Bel
 
 Temel geliştirme sayfamızdır. Bu sayfa içinde **<app-root> </app-root>**  temel direktifi direktifini barındırmaktadır.
 
+**src/styles.css**
+
+Bu yeni bir ozelliktir. Global css dosyasidir. Tum projede yuklenecek olan .css dosylarini buraya yazabilir veya buraya import edebiliriz.
+
+Ornek:
+
+`import "~bootstrap/dist/css/bootstrap.min.css";`
+
+kodu yardimiyla **styles.css** dosyamiza **bootstrap.min.css** dosyamizi  import ettik. Artik boostrap.css projenin her yerinden erisilebilir olacak.
+
 **src/main.ts**
 
 Uygulamanın ana giriş noktasıdir. Program.cs’si diyebiliriz. Uygulamanın compiler edilmesinden tutunda hangi modülün ana modül olarak ayarlanacağı bu yapı içerisinde belirtilir.
