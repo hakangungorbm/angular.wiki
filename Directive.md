@@ -35,9 +35,11 @@ Başka bir örnek:
 
 `<h3 *ngIf="products; else noProduct">{{title}}</h3> `
 
-<ng-template #noProduct>
-<p></p>
-</ng-template>
+`<ng-template #noProduct>`
+
+`<p>asfdasfd<p>`
+
+`</ng-template>`
 
 Not: **else** kullanımının **noktalı virgül (;) + else + template adı**  sıralamasında yapıldığına dikkat edelim.
 
