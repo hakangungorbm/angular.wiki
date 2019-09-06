@@ -43,7 +43,7 @@ Başka bir örnek:
 
 Not: **else** kullanımının **noktalı virgül (;) + else + template adı**  sıralamasında yapıldığına dikkat edelim.
 
-Burada da şunu diyoruz. Eğer **products ** değişkeninde bir veri varsa **h3 tag** ı göster. Yok eğer ürün yoksa bu durumda **noProduct** şablonunu görünür yap. Biz bu noProduct şablonunu yukardaki şekilde **<ng-template> kullanarak tanımlayabiliriz.**
+Burada da şunu diyoruz. Eğer **products** değişkeninde bir veri varsa **h3 tag** ı göster. Yok eğer ürün yoksa bu durumda **noProduct** şablonunu görünür yap. Biz bu noProduct şablonunu yukardaki şekilde **<ng-template> kullanarak tanımlayabiliriz.**
 
 
 ***ngFor** =  döngü ile html elemanları eklememizi sağlar.
