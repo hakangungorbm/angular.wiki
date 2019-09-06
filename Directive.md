@@ -33,6 +33,17 @@ Başka bir örnek:
 
 .ts dosyamızdaki component içerisinde tanımladığımız products değişkeninde bir veri varsa bu <h3> tag ı görünür olacak. Yok veri yoksa bu durumda <h3> tag ı görünmez olur.
 
+`<h3 *ngIf="products; else noProduct">{{title}}</h3> `
+
+<ng-template #noProduct>
+<p></p>
+</ng-template>
+
+Not: **else** kullanımının **noktalı virgül (;) + else + template adı**  sıralamasında yapıldığına dikkat edelim.
+
+Burada da şunu diyoruz. Eğer **products ** değişkeninde bir veri varsa **<h3> tag** ı göster. Yok eğer ürün yoksa bu durumda **noProduct** şablonunu görünür yap. Biz bu noProduct şablonunu yukardaki şekilde **<ng-template> kullanarak tanımlayabiliriz.**
+
+
 ***ngFor** =  döngü ile html elemanları eklememizi sağlar.
 
 Örnek kullanımı :
