@@ -64,5 +64,27 @@ Bir html elemanının görüntüsü ve davranışı değiştirmeye yarar. Angula
 Örnek kullanımı :
 
 `<div [ngStyle]="myConditionalStyles">`
+
    `content ... `
+
 `</div>`
+
+myConditionalStyles; koşullu stilleri tanımladığımız obje. Bunu da componentimizde bu şekilde tanımlayabiliriz:
+
+`myConditionalStyles: {};`
+
+`setStyles() {`
+
+  `this.myConditionalStyles = {`
+
+  `'font-style':  this.canSave      ? 'italic' : 'normal',`
+
+  `'font-weight': !this.isUnchanged ? 'bold'   : 'normal',`
+
+  `'font-size':   this.isSpecial    ? '24px'   : '12px'`
+
+  `};`
+
+`}`
+
+bu şekilde divimiz içerisindeki stiller tanımladığımız koşullara göre değişiklik göstrecektir.
