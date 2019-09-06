@@ -17,4 +17,13 @@ Angular da Directive ler 2 kısma ayrılır:
 Bir html elemanına dinamik olarak başka html elemanlarının eklenmesi, ve kaldırılması gibi görevleri üstlenir.
 Angular bünyesinde bulunan bazı Structural directivler:
 
-**ngIf** =  Bir html elemanının koşula göre sayfaya eklenip eklenmemesi sağlanır.
+***ngIf** =  Bir html elemanının koşula göre sayfaya eklenip eklenmemesi sağlanır.
+
+Örnek Kullanım:
+
+<div *ngIf="result == success">Successfull</div>
+
+componentimizde ‘result’ adında bir değişkenimiz olduğunu düşünürsek, bu değişkenimizin ‘success’ değerinde olması durumda div elamanımız sayfada görüntülenecektir aksi durumda sayfaya eklenmiyecek.
+
+***ngFor** =  döngü ile html elemanları eklememizi sağlar.
+Örnek kullanımı :
