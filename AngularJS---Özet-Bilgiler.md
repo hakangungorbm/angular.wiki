@@ -1,3 +1,5 @@
+## Yollar(İki nokta - Tek nokta - Tilda)
+
 Dosyalara erişmek için yollar (İmport kullanırken)
 
 ../src/...... -> şeklinde devam edenler bir üst dizindeki klasöre
@@ -10,6 +12,9 @@ Dosyalara erişmek için yollar (İmport kullanırken)
 
 Örnek: CSS dosyası içine bootsrap ı import ederken
 
-**import "~bootstrap/dist/css/bootstrap.min.css";**
+`import "~bootstrap/dist/css/bootstrap.min.css";`
 
 şeklinde ekleriz.
+
+## Global ve Local CSS Kullanımı
+
