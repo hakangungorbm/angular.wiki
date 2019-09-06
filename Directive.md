@@ -58,6 +58,8 @@ Burada da şunu diyoruz. Eğer **products** değişkeninde bir veri varsa h3 tag
 
 componentimizde **items **adında bir dizi olduğunu düşünürsek; bu dizi içinde var olan elemanların isimlerini tek tek listeliyecektir. Yani bildigimiz foreach döngüsü.
 
+Not: **"let item of items"**  ifadesi ecmascript teki **for-of**  yapısı ile aynı yapıdır.
+
 **[ngSwitch]** = Bir değerin farklı koşullarına göre görüntülenme sağlayabiliriz.
 
 Örnek kullanımı :
