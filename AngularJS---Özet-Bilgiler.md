@@ -21,3 +21,17 @@ Dosyalara erişmek için yollar (İmport kullanırken)
 
 ## Global ve Local CSS Kullanımı
 
+**Global css** dosyamız styles.css dosyasıdır. Bu dosyaya .css kodları yazabilir veya bir başka .css dosyasını import edebiliriz.
+
+`import "~bootstrap/dist/css/bootstrap.min.css";`
+
+kodu yardimiyla **styles.css** dosyamiza bootstrap.min.css dosyamizi import ettik.
+
+Artik boostrap.css projenin her yerinde çalışır olacak.
+
+**Local css **dosyalarımız ise her componentin kendi .css dosyasıdır.
+
+Örneğin **product.component.css** dosyası içine yazdığımız css kodları sadece bu komponent içinde çalışır.
+
+Aynı şekilde ana component imiz olan **app.componenet.css** içinde yazdığımız css kodlarıda ana komponentin dahil olduğu her yerde geçerli demektir.
+
