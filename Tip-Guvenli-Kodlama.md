@@ -18,8 +18,9 @@ Angular da var olan listemizi HTML sayfamizda gostermek icin ***ngFor** kullanir
 
   `mainTitle: "Urunler";`
 
-  `products: any [] = [`
+  `products: **any []** = [`
     `{`
+
       `title: 'laptop',`
 
       `description: "asdf",`
