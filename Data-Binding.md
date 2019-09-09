@@ -18,7 +18,7 @@ HTML elemanı property'sini component üzerindeki bir değere set etmektir. Yuka
 
 ## 3) Event Binding
 
-<li (click)=selectCustomer(customer)"></li>
+`<li (click)=selectCustomer(customer)" > </li>`
 
 Bu kod li elemanına bir click event'i bağladı ve component üzerindeki selectCustomer metoduna seçtiğimiz müşteri objesini gönderdi.
 
