@@ -6,7 +6,7 @@ Angular üzerinde 4 tip data binding vardır.
 
 ## 1) Interpolation
 
-<h1>{{customer.name}}</h1> 
+< h1 > {{customer.name}} < h1 > 
 
 Componentin customer objesinin name alani html elemanı içerisinde gösterilir.
 
