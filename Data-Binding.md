@@ -12,7 +12,7 @@ Componentin customer objesinin name alani html elemanı içerisinde gösterilir.
 
 ## 2) Property Binding
 
-<button type="submit" [disabled]="!onayForm.valid">Tamamla</button>
+`<button type="submit" [disabled]="!onayForm.valid"> Tamamla < button>`
 
 HTML elemanı property'sini component üzerindeki bir değere set etmektir. Yukarıdaki kod da: onay formundaki tüm kontroller sağlanmadıysa butonun disabled olması gerektiğini ifade ediyor ve bunu da butonun disabled property sine Component'in onayForm.valid değerini bind ederek sağlıyor.
 
