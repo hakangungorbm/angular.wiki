@@ -4,15 +4,51 @@ Angular bu yaptığımız **pull / push** işlevini bizim adımıza yapar. Data 
 
 Angular üzerinde 4 tip data binding vardır.
 
-## 1) Interpolation
+## 1) Interpolation (one way data binding)
 
 `< h1 > {{customer.name}} < h1 > `
 
 Componentin customer objesinin name alani html elemanı içerisinde gösterilir.
 
-## 2) Property Binding
+## 2) Property Binding  (one way data binding)
 
 `<button type="submit" [disabled]="!onayForm.valid"> Tamamla < button>`
+
+[] köşeli parantezler datayı bir html elamanına bağlamak için kullanılır. 
+
+Örnek: 
+
+Component te şöyle tanımlı bir sınıf var:
+
+export class ornekSinif {
+this.imageURL : "http://pexels.image.jpg"
+}
+
+HTML dosyamıza bunu şu şekilde bind ederiz:
+
+<img [src]="imageURL" />
+
+burda component içerisinde tanımlı olan imageURL değeri değiştiğinde HTML elementi olan src nin değeride değişecektir.
+
+Aynı şekilde [] köşeli parantezleri kullanarak component ede veri gönderebiliriz. Örneğin people isimli bir componente veri göndermek istediğimizde:
+
+@Componet ({
+
+   selector: 'app-people'
+   template: '<people [person]="title"></people>
+              <button (click)="changeTitle"></button>
+             '   
+})
+
+export class PeopleComponent {
+   title: "people uygulamasi"
+   changeTitle() {
+       this.title = "Angular People"
+   }
+}
+
+
+
 
 HTML elemanı property'sini component üzerindeki bir değere set etmektir. Yukarıdaki kod da: onay formundaki tüm kontroller sağlanmadıysa butonun disabled olması gerektiğini ifade ediyor ve bunu da butonun disabled property sine Component'in onayForm.valid değerini bind ederek sağlıyor.
 
