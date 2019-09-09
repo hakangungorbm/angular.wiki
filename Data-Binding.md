@@ -24,5 +24,8 @@ Bu kod li elemanına bir click event'i bağladı ve component üzerindeki select
 
 ## 4) Two way Data Binding
 
+Buradaki input değerleri component den input box , kullanıcının yaptığı değişikliklerden sonra ise input box dan geri component e gider. Her zaman en son değer kalır
 
 ![](http://www.infragistics.com/community/cfs-filesystemfile.ashx/__key/CommunityServer.Blogs.Components.WeblogFiles/dhananjay_5F00_kumar.twowaydatabinding/5076.img4.PNG)
+
+![](https://angular.io/generated/images/guide/architecture/component-databinding.png)
