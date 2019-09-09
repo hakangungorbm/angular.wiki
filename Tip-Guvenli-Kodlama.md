@@ -1,33 +1,36 @@
 Angular da var olan listemizi HTML sayfamizda gostermek icin ***ngFor** kullaniriz. ngFor kullanarak verilerimizi şu şekilde kullanıyorduk. Component tanımlamamız:
 
-import { Component } from '@angular/core'
+`import { Component } from '@angular/core'`
 
-@Component({
+`@Component({`
 
-  selector: 'app-example',
+  `selector: 'app-product',`
 
-  templateUrl: './example.component.html',
+  `templateUrl: './product.component.html',`
 
-  styleUrls: ['./example.component.css'],
+  `styleUrls: ['./product.component.css'],`
 
-})
-export class ProductComponent extends OnInit {
+`})`
 
-  constructor () {};
+`export class ProductComponent extends OnInit {`
 
-  mainTitle: "Urunler";
+  `constructor () {};`
 
-  products: any [] = [
-    {
-      title: 'laptop',
+  `mainTitle: "Urunler";`
 
-      description: "asdf",
+  `products: any [] = [`
+    `{`
+      `title: 'laptop',`
 
-      id: 1
+      `description: "asdf",`
 
-    },
+      `id: 1`
 
-    .........   // seklinde devam eden bir array var burada diye dusunelim.
+    `},`
 
-  ]
-}
+    `.........   // seklinde devam eden bir array var burada diye dusunelim.__`
+
+  `]`
+`}`
+
+asdf
