@@ -1,12 +1,12 @@
 Angular ın bize sunduğu en önemli özelliklerden birisi data binding dir. Angular framework un olmadığı bir ortamda HTML dokümanı üzerinde manipulasyon yapmamız için harici bir kaynaktan  verileri göndermek ve kullanıcıdan alınan girdileri aksiyona çevirmek (event listener lar ile)  gerekir.
 
-Angular bu yaptığımız **pull / push** işlevini bizim adımıza yapar. Data Binding özelliği sayesinde html template üzerindeki kontroller ile (Örnek: {{name}}) component üzerindeki kontoller **senkron** şekilde çalışır.
+Angular bu yaptığımız **pull / push** işlevini bizim adımıza yapar. Data Binding özelliği sayesinde html template üzerindeki kontroller ile ( **Örnek: {{name}}** ) component üzerindeki kontoller **senkron** şekilde çalışır.
 
 Angular üzerinde 4 tip data binding vardır.
 
 ## 1) Interpolation
 
-< h1 > {{customer.name}} < h1 > 
+`< h1 > {{customer.name}} < h1 > `
 
 Componentin customer objesinin name alani html elemanı içerisinde gösterilir.
 
