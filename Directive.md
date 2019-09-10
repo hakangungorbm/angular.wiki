@@ -363,6 +363,14 @@ trackBy fonksiyonu listemizde sadece değişen elemanlar için DOM yüklemesi ya
 
 Bu durumda kizOgrenciler array i değişirse sadece değişen element üzerinde çalışır.
 
+### *ngFor un Diğer Veri Tipleriyle Çalışması
+
+ngFor tasarımı ve yapısı gereği sadece itarable verilerle çalışır. (Üzerinde gezinebildiğimiz array tarzı)
+
+Peki ya düz nesneler veya haritalar
+
+
+
 ### [ngSwitch]
 
 Bir değerin farklı koşullarına göre görüntülenme sağlayabiliriz.
