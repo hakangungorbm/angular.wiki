@@ -163,7 +163,7 @@ odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...
 
 `let first = first; let last = last"`
 
-`[ngClass]="{ first: first, last: last }">`
+`[ngClass]="{ first: first, last: last }">`  // Bu satır önemli (html elementine sınıf atar)
 
 `</li>`
 
@@ -174,32 +174,60 @@ odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...
 **Even ve odd için örnek kullanım:**
 
 `<div class="container">`
+
   `<table class="table table-responsive">`
+
     `<thead>`
+
         `<tr>`
+
           `<th>Index</th>`
+
           `<th>Actor Name</th>`
+
           `<th>Character Name</th>`
+
           `<th>Gender</th>`
+
           `<th>Status</th>`
+
         `</tr>`
+
     `</thead>`
+
     `<tbody>`
+
       `<tr *ngFor="let character of characters; `
+
                   `let i = index;`
+
                   `let even = even; `
+
                   `let odd = odd"`
-                  `[ngClass]="{ odd: odd, even: even }">`
+
+                  `[ngClass]="{ odd: odd, even: even }">`  // Bu satır önemli (html elementine sınıf atar)
+
         `<td>{{ i }}</td>`
+
         `<td>{{ character.actor_name }}</td>`
+
         `<td>{{ character.character_name }}</td>`
+
         `<td>{{ character.gender }}</td>`
+
         `<td>{{ character.status }}</td>`
+
       `</tr>`
+
     `</tbody>`
+
   `</table>`
+
 `</div>`
 
+Çıktısı:
+
+![](https://appdividend.com/wp-content/uploads/2019/02/How-to-stripe-a-table-using-even-and-odd.png)
 
 
 
