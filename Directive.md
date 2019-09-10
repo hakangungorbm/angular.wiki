@@ -144,11 +144,15 @@ Sonuç şu şekilde oldu:
 
 Arrayin ilk ve son indekslerini, bu indekslere ("ilk") ve ("son") diye değerler atayarak alabiliriz.  Değerler boolean tipindedir. 
 
-<ul>
+`<ul>`
 
-  < li *ngFor="let element of array; **let first = first; let last = last**" **[ngClass]="{ first: first, last: last }**">< / li >
-
-</ul>
+`<li `
+`*ngFor="let element of array;`
+`**let first = first; let last = last**"`
+`**[ngClass]="{ first: first, last: last }**">`
+`</li>`
+`{{element.name}}`
+`</ul>`
 
 
 
