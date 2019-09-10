@@ -134,6 +134,21 @@ Her bir elemanın indeksini almak için ngFor directive inin içine başka bir d
 
 `</ul>`
 
+Sonuç şu şekilde oldu:
+
+* 1. Powers Schneider, 32
+* 2. Adrian Lawrence, 25
+* 3. Boyer Stanley, 32
+
+**Array in İLK ve SON indekslerine erişmek**
+
+Arrayin ilk ve son indekslerini, bu indekslere ("ilk") ve ("son") diye değerler atayarak alabiliriz.  Değerler boolean tipindedir. 
+
+<ul>
+
+  <li *ngFor="let element of array; **let first = first; let last = last**" **[ngClass]="{ first: first, last: last }**"></li>
+
+</ul>
 
 
 
