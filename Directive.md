@@ -146,7 +146,7 @@ Arrayin ilk ve son indekslerini, bu indekslere ("ilk") ve ("son") diye değerler
 
 <ul>
 
-  <li *ngFor="let element of array; **let first = first; let last = last**" **[ngClass]="{ first: first, last: last }**"></li>
+  < li *ngFor="let element of array; **let first = first; let last = last**" **[ngClass]="{ first: first, last: last }**">< / li >
 
 </ul>
 
