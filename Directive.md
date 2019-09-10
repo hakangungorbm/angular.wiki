@@ -270,9 +270,95 @@ odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...
 
 ![](https://appdividend.com/wp-content/uploads/2019/02/How-to-stripe-a-table-using-even-and-odd.png)
 
+Angular ile yapılan DOM manipülasyonları (silme, ekleme, değiştirme, güncelleme vs. ) normal JavaScript kodlarıyla yapılan manipulasyona kıyasla oldukça iyi performans sergiler.
+
+Örneğin bir html sayfasında bulunan listenin yeniden oluşturulması genellikle üç durumdan birinde gerçekleşir:
+
+* Array e bir öğe eklendiğinde
+* Bir öğe arrayden kaldırıldığında
+* Array de bulunan öğeler yeniden sıralandığında
+
+ngFor direktifinin DOM manipülasyonu en aza indirgemek için, optimize edilmiştir. Örneğin, diziye bir öğe eklenirse, tüm liste yeniden oluşturmaz. Bunun yerine, yalnızca yeni eklenen öğe ilave edilir. Aynı şey, bir öğe diziden kaldırıldığında da olur. **Tüm bu optimizasyonu yapmak için en önemli şartı ngFor a gönderilecek olan objenin bir array içinde olmasıdır.** 
+
+Burada önemli bir sorun daha ortaya çıkıyor. Kullandığımız array değiştiğinde (Örneğin: servisten son hali tekrar yüklendiğinde) liste gösterimi için oluşturulan tüm DOM tekrar güncellenmektedir. Eğer liste boyutu büyük ise tüm DOM'un yüklenmesi performans sorunu yaratabilir. Bu durumun önüne geçmek için aşağıdaki trackBy fonksiyonu yöntemini kullanırız.
+
+### *ngFor ile trackBy Kullanımı
+
+trackBy fonksiyonu listemizde sadece değişen elemanlar için DOM yüklemesi yapar. trackBy fonksiyonu unique bir özellik üzerinden çalışır. (Örneğin: id veya adi veya bir nesne vs. Ama tek bir tane özelliği alır)
+
+Örneğin listemizde:
+
+[
+{id: 1, adi: "hakan"},
+{id: 2, adi: "gungor"}
+]
+
+şeklinde bir listemiz olsun. Eğer rest api den bir sonraki aşamada:
+
+[
+{id: 1, adi: "hakan"},
+{id: 2, adi: "gungor"}
+{id: 2, adi: "mehmet"}
+]
+
+şeklinde bir liste gelirse DOM'da listemizin sadece 3. elemanı için güncelleme yapılacaktır.
+
+`import {Component} from '@angular/core';`
+
+`@Component({`
+
+  `selector: 'app-root',`
+
+  `templateUrl: './app.component.html',`
+
+  `styleUrls: ['./app.component.scss']`
+
+`})`
+
+`export class AppComponent {`
+
+  `erkekOgrenciler = [`
+
+    `{id: 1, adi: 'Ali', not: 10)},`
+
+    `{id: 2, adi: 'Veli', not: 10)},`
+
+    `{id: 3, adi: 'Ahmet', not: 10)}`
+
+  `];`
 
 
-**[ngSwitch]** = Bir değerin farklı koşullarına göre görüntülenme sağlayabiliriz.
+  `kizOgrenciler = [`
+
+    `{id: 1, adi: 'Ayşe', not: 10)},`
+
+    `{id: 2, adi: 'Fatma', not: 10)},`
+
+    `{id: 3, adi: 'Hatice', not: 10)}`
+`];`
+
+
+  `trackByFn(index: number, kisi: number) {`
+    `return kisi.id;`
+  `}`
+
+`}`
+
+**Not:** Yukarıdaki tanımlamada **index: number** ifadesi sabittir. 
+
+Şimdi ise componentin .html dosyasını açıp ngFor direktifimizi şu şekilde güncelliyoruz.
+
+`<ul>`
+
+`<li *ngFor="let kizlar of kizOgrenciler; trackBy : trackByFn"> {{kizlar.adi}}`
+
+`</li>`
+
+Bu durumda kizOgrenciler array i değişirse sadece değişen element üzerinde çalışır.
+
+### [ngSwitch]
+
+Bir değerin farklı koşullarına göre görüntülenme sağlayabiliriz.
 
 Örnek kullanımı :
 
@@ -289,6 +375,7 @@ odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...
 language değerine göre uygun olan koşulu gösterecektir.
 
 Direktifler başındaki *** (astiriks)** işaretleri, bu html elemanının arka planda <ng-template> tagı ile kaplanmasını sağlar bu tagın alanına göre neyin görüntülenip, görüntülenmeyeceğine karar verilir.
+
 
 ## Attribute Directives
 
