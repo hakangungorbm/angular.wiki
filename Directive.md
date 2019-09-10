@@ -148,10 +148,15 @@ Arrayin ilk ve son indekslerini, bu indekslere ("ilk") ve ("son") diye değerler
 
 `<li `
 `*ngFor="let element of array;`
-`**let first = first; let last = last**"`
-`**[ngClass]="{ first: first, last: last }**">`
+
+`let first = first; let last = last"`
+
+`[ngClass]="{ first: first, last: last }">`
+
 `</li>`
+
 `{{element.name}}`
+
 `</ul>`
 
 
