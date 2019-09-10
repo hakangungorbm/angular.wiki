@@ -17,7 +17,9 @@ Angular da Directive ler 2 kısma ayrılır:
 Bir html elemanına dinamik olarak başka html elemanlarının eklenmesi, ve kaldırılması gibi görevleri üstlenir.
 Angular bünyesinde bulunan bazı Structural directivler:
 
-***ngIf** =  Bir html elemanının koşula göre sayfaya eklenip eklenmemesi sağlanır.
+### *ngIf
+
+Bir html elemanının koşula göre sayfaya eklenip eklenmemesi sağlanır.
 
 Örnek Kullanım:
 
@@ -46,7 +48,9 @@ Not: **else** kullanımının **noktalı virgül (;) + else + template adı**  s
 Burada da şunu diyoruz. Eğer **products** değişkeninde bir veri varsa h3 tag ı göster. Yok eğer ürün yoksa bu durumda **noProduct** şablonunu görünür yap. Biz bu noProduct şablonunu yukardaki şekilde **<ng-template> kullanarak tanımlayabiliriz.**
 
 
-***ngFor** =  döngü ile html elemanları eklememizi sağlar.
+### *ngFor
+
+Döngü ile html elemanları eklememizi sağlar.
 
 Örnek kullanımı :
 
