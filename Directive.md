@@ -64,7 +64,7 @@ componentimizde **items **adında bir dizi olduğunu düşünürsek; bu dizi iç
 
 Not: **"let item of items"**  ifadesi ecmascript teki **for-of**  yapısı ile aynı yapıdır.
 
-**example-component** adında bir component imizin olduğunu düşünelim.
+**example** adında bir component imizin olduğunu düşünelim. Bu component property olarak bir array alıyor. Bu array aşağıdaki örnekte göründüğü gibi statik olabilir veya çalışma zamanında REST-API'den veri alarak dinamik doldurulabilir.
 
 `import { Component } from '@angular/core'`
 
@@ -112,12 +112,27 @@ Not: **"let item of items"**  ifadesi ecmascript teki **for-of**  yapısı ile a
   `]`
 `}`
 
-asdf
+İşte yukarıdaki array imizi bu component in **.html şablonunda** görüntülemek için ***ngFor** u kullanabiliriz. Array in her bir dizi elemanı için bir **< li >** oluşturmak istersek ngFor direktifini kullanabiliriz.
 
+`<ul>`
 
+  `<li *ngFor="let element of array">{{element.name}}, {{element.age}}</li>`
 
+`</ul>`
 
+**Dizinin Her Bir Elamanının İndeksini Almak**
 
+Her bir elemanın indeksini almak için ngFor directive inin içine başka bir değişken tanımlarız. Tanımladığımız değişkeni istediğimiz gibi isimlendiririz. Şimdilik "i" diyelim. Dizinin o indexdeki değerini almak için, aynı zamanda bu dizine "index" vermemiz gerekir.
+
+`<ul>`
+
+  `<li *ngFor="let element of array; let i = index">`  // **index kelimesi sabit**
+
+    `{{i}}. {{element.name}}, {{element.age}}`
+
+  `</li>`
+
+`</ul>`
 
 
 
