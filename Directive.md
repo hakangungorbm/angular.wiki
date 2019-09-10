@@ -126,7 +126,9 @@ Her bir elemanın indeksini almak için ngFor directive inin içine başka bir d
 
 `<ul>`
 
-  `<li *ngFor="let element of array; let i = index">`  // **index kelimesi sabit**
+  `<li *ngFor="let element of array; let i = index">`
+
+// **"index" kelimesi iterasyondaki geçerli elementin sırasını verir**
 
     `{{i}}. {{element.name}}, {{element.age}}`
 
@@ -142,7 +144,19 @@ Sonuç şu şekilde oldu:
 
 **Array in İLK ve SON indekslerine erişmek**
 
-Arrayin ilk ve son indekslerini, bu indekslere ("ilk") ve ("son") diye değerler atayarak alabiliriz.  Değerler boolean tipindedir. 
+Arrayin ilk ve son indekslerini, odd (çift sıradakileri) ve even (tek sıradakileri) bu indekslere ("firs")("last") diye değerler atayarak alabiliriz.  Değerler boolean tipindedir. 
+
+index: number: "index" kelimesi iterasyondaki geçerli elementin sırasını verir
+
+first: boolean: "first" degeri iterasyon ilk element üzerinde iken true değerini alır
+
+last: boolean: "last" degeri iterasyon ilk element üzerinde iken true değerini alır
+
+even: boolean: "even" degeri iterasyon tekli elementler üzerinde iken (1,3,5...) true değerini alır
+
+odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...) true değerini alır
+
+Örnekle inceleyelim:
 
 `<ul>`
 
