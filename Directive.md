@@ -154,22 +154,63 @@ even: boolean: "even" degeri iterasyon tekli elementler üzerinde iken (1,3,5...
 
 odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...) true değerini alır
 
-Örnekle inceleyelim:
+**First ve Last Kullanımları Örnekle inceleyelim:**
 
-`<ul>`
+`<div class="container">`
 
-`<li `
-`*ngFor="let element of array;`
+  `<table class="table table-responsive">`
 
-`let first = first; let last = last"`
+    `<thead>`
 
-`[ngClass]="{ first: first, last: last }">`  // Bu satır önemli (html elementine sınıf atar)
+        `<tr>`
 
-`</li>`
+          `<th>Index</th>`
 
-`{{element.name}}`
+          `<th>Actor Name</th>`
 
-`</ul>`
+          `<th>Character Name</th>`
+
+          `<th>Gender</th>`
+
+          `<th>Status</th>`
+
+        `</tr>`
+
+    `</thead>`
+
+    `<tbody>`
+
+      `<tr *ngFor="let character of characters; `
+
+                  `let i = index;`
+
+                  `let first = first; `
+
+                  `let last = last"`
+
+                  `[ngClass]="{ first: first, last: last }">`
+
+        `<td>{{ i }}</td>`
+
+        `<td>{{ character.actor_name }}</td>`
+
+        `<td>{{ character.character_name }}</td>`
+
+        `<td>{{ character.gender }}</td>`
+
+        `<td>{{ character.status }}</td>`
+
+      `</tr>`
+
+    `</tbody>`
+
+  `</table>`
+
+`</div>`
+
+Çıktısı:
+
+![](https://appdividend.com/wp-content/uploads/2019/02/Identifying-the-first-and-the-last-row-of-a-table.png)
 
 **Even ve odd için örnek kullanım:**
 
