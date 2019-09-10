@@ -171,34 +171,34 @@ odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...
 
 `</ul>`
 
-Even ve odd için örnek kullanım:
+**Even ve odd için örnek kullanım:**
 
-<div class="container">
-  <table class="table table-responsive">
-    <thead>
-        <tr>
-          <th>Index</th>
-          <th>Actor Name</th>
-          <th>Character Name</th>
-          <th>Gender</th>
-          <th>Status</th>
-        </tr>
-    </thead>
-    <tbody>
-      <tr *ngFor="let character of characters; 
-                  let i = index;
-                  let even = even; 
-                  let odd = odd"
-                  [ngClass]="{ odd: odd, even: even }">
-        <td>{{ i }}</td>
-        <td>{{ character.actor_name }}</td>
-        <td>{{ character.character_name }}</td>
-        <td>{{ character.gender }}</td>
-        <td>{{ character.status }}</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+`<div class="container">`
+  `<table class="table table-responsive">`
+    `<thead>`
+        `<tr>`
+          `<th>Index</th>`
+          `<th>Actor Name</th>`
+          `<th>Character Name</th>`
+          `<th>Gender</th>`
+          `<th>Status</th>`
+        `</tr>`
+    `</thead>`
+    `<tbody>`
+      `<tr *ngFor="let character of characters; `
+                  `let i = index;`
+                  `let even = even; `
+                  `let odd = odd"`
+                  `[ngClass]="{ odd: odd, even: even }">`
+        `<td>{{ i }}</td>`
+        `<td>{{ character.actor_name }}</td>`
+        `<td>{{ character.character_name }}</td>`
+        `<td>{{ character.gender }}</td>`
+        `<td>{{ character.status }}</td>`
+      `</tr>`
+    `</tbody>`
+  `</table>`
+`</div>`
 
 
 
