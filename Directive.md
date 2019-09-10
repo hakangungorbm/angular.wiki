@@ -122,13 +122,11 @@ Not: **"let item of items"**  ifadesi ecmascript teki **for-of**  yapısı ile a
 
 **Dizinin Her Bir Elamanının İndeksini Almak**
 
-Her bir elemanın indeksini almak için ngFor directive inin içine başka bir değişken tanımlarız. Tanımladığımız değişkeni istediğimiz gibi isimlendiririz. Şimdilik "i" diyelim. Dizinin o indexdeki değerini almak için, aynı zamanda bu dizine "index" vermemiz gerekir.
+Her bir elemanın indeksini almak için ngFor directive inin içine başka bir değişken tanımlarız. Tanımladığımız değişkeni istediğimiz gibi isimlendiririz. Şimdilik "i" diyelim. Dizinin o indexdeki değerini almak için, aynı zamanda bu dizine **"index"** keywordünü vermemiz gerekir. "index" kelimesi iterasyondaki geçerli elementin sırasını verir
 
 `<ul>`
 
   `<li *ngFor="let element of array; let i = index">`
-
-// **"index" kelimesi iterasyondaki geçerli elementin sırasını verir**
 
     `{{i}}. {{element.name}}, {{element.age}}`
 
@@ -173,7 +171,34 @@ odd: boolean: "odd" degeri iterasyon çiftli elementler üzerinde iken (2,4,6...
 
 `</ul>`
 
+Even ve odd için örnek kullanım:
 
+<div class="container">
+  <table class="table table-responsive">
+    <thead>
+        <tr>
+          <th>Index</th>
+          <th>Actor Name</th>
+          <th>Character Name</th>
+          <th>Gender</th>
+          <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let character of characters; 
+                  let i = index;
+                  let even = even; 
+                  let odd = odd"
+                  [ngClass]="{ odd: odd, even: even }">
+        <td>{{ i }}</td>
+        <td>{{ character.actor_name }}</td>
+        <td>{{ character.character_name }}</td>
+        <td>{{ character.gender }}</td>
+        <td>{{ character.status }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 
 
