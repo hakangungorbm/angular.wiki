@@ -367,8 +367,41 @@ Bu durumda kizOgrenciler array i değişirse sadece değişen element üzerinde 
 
 ngFor tasarımı ve yapısı gereği sadece itarable verilerle çalışır. (Üzerinde gezinebildiğimiz array tarzı)
 
-Peki ya düz nesneler veya haritalar
+Peki ya verilerimiz "eski tip js nesneleri" veya "map" olursa bu durumda ne yaparız. Aşağıda *ngFor'un farklı veri yapılarıyla nasıl kullanılacağına dair bazı örnekler ekliyorum:
 
+JS Nesneleri:
+
+Verimizi düz JavaScript objelerinde saklayabiliriz. Bu objeler map gibi davranıyorlar ve bir key ile verilere erişme konusunda çok hızlılar. Burada tek dikkat etmemiz gereken kullandığımız js objelerini ngFor ile uyumlu hale getirmek için o objeyi bir array e dönüştürmemiz gerekir. Bu dönüştürme işini yapmanın en iyi yolu Angular PİPE lar (PİPE: Herhangi bir veriyi, component içinde kod yazmaya gerek kalmadan, şablon (template) üzerinde başka biçime dönüştürebilmeye (transform) olanak veren birer filtreleme diyebiliriz. )
+
+`import { PipeTransform, Pipe } from '@angular/core'`
+
+`@Pipe({ name: 'values' })`
+
+`export class ValuesPipe implements PipeTransform {`
+
+  `transform(value, args: string[]): any {`
+
+    `let values = []`
+
+    `for (let key in value) {`
+
+      `values.push(value[key])`
+
+    `}`
+
+    `return values`
+
+  `}`
+
+`}`
+
+Yukarıda pipe yardımıyla dönüştürdüğümüz veri .html şablon içerisinde şu şekilde kullanılabilir:
+
+`<ul>`
+
+  `<li *ngFor="let element of object | values"></li>`
+
+`</ul>`
 
 
 ### [ngSwitch]
