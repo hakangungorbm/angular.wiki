@@ -288,18 +288,25 @@ trackBy fonksiyonu listemizde sadece değişen elemanlar için DOM yüklemesi ya
 
 Örneğin listemizde:
 
-[
-{id: 1, adi: "hakan"},
-{id: 2, adi: "gungor"}
-]
+`[`
+
+`{id: 1, adi: "hakan"},`
+
+`{id: 2, adi: "gungor"}`
+
+`]`
 
 şeklinde bir listemiz olsun. Eğer rest api den bir sonraki aşamada:
 
-[
-{id: 1, adi: "hakan"},
-{id: 2, adi: "gungor"}
-{id: 2, adi: "mehmet"}
-]
+`[`
+
+`{id: 1, adi: "hakan"},`
+
+`{id: 2, adi: "gungor"},`
+
+`{id: 2, adi: "mehmet"}`
+
+`]`
 
 şeklinde bir liste gelirse DOM'da listemizin sadece 3. elemanı için güncelleme yapılacaktır.
 
