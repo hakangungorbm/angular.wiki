@@ -31,6 +31,15 @@ Angular birçok built-in pipe ile gelir. Hepsi herhangi bir şablonda kullanım 
 
 Bir pipe, verinin görüntülenmesinde ince ayar yapmak için istediğimiz sayıda parametre alabilir.
 
+Bir pipe a parametre eklemek için pipe isminden sonra iki nokta üst üste (:) koyarız ve ardından vereceğimiz parametre değerini (Örnek para birimi: **'EUR'** gibi) yazarız. Pipe birden fazla parametre kabul ediyorsa, vereceğimiz parametreler virgülle ayrılır (**Örnek:    1: 5**)
+
+Aşağıdaki örnekte gelen tarih verisini parametre vererek istediğimiz formata sokuyoruz.
+
+`<p>Hakan'ın doğum günü {{ birthday | date:"MM/dd/yy" }} </p>`
+
+**Çıktısı:** Hakan'ın doğum günü 10/10/86
+
+Angular ile gelen built-in pipe lar aşağıda listelenmiştir:
 
 **async:** Observable veya Promiselerin yayınladığı son değeri gösterebilmenizi sağlar.
 
