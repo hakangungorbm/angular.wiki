@@ -9,6 +9,6 @@ Pipe sayesinde sınıfını tanımladığımız TypeScript dosyasına bulaşmada
 
 app.component.html dosyasını açıp içindekileri aşağıdaki kodla değiştirin:
 
-<pre>
-<code>{{  {data: true} | json   }}</code>
-</pre>
+`<pre>`
+`<code>{{  {data: true} | json   }}</code>`
+`</pre>`
