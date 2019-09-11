@@ -45,9 +45,15 @@ Angular ile gelen built-in pipe lar aşağıda listelenmiştir:
 
 **currency:** Sayıları para birimi olarak gösterebilmenize olanak verir. Dili dikkate alır.
 
+Örnek: `{{6589.23 | currency:"USD":true}}`  // true parametresi para biriminin işaretini getirir.
+
 **date:** Date nesnesi, sayı veya ISO tarih metinlerini çeşitli tarih biçimlerinde gösterebilmenizi sağlar. Dili dikkate alır.
 
+Örnek:  `{{todaydate | date:'d/M/y'}}`
+
 **decimal:** Ondalık göstermede kullanılır. Dili dikkate alır.
+
+Örnek: `{{ 454.78787814 | number: '3.4-4' }}`
 
 **i18nPlural:** Çevirilerde tekil/çoğul gösterimlere yardımcı olur.
 
@@ -55,20 +61,58 @@ Angular ile gelen built-in pipe lar aşağıda listelenmiştir:
 
 json: Yukarıda açıkladığım gibi içerisine verilen değeri json objesi şeklinde gösterir (key-value)
 
-**keyvalue:** Object ve Mapleri ngFor ile dönülebilir hale getirir. (Bu pipe sayesinde iterable olmayan verilerle ngFor kullanabiliriz.)
+Örnek: `{{ jsonval | json }}`
 
-lowercase: Metnin tümünü küçük harfe çevirmeye yarar.
+**keyvalue:** Object ve Mapleri ngFor ile dönülebilir hale getirir. (Bu pipe sayesinde iterable olmayan js objeleri ve map ler key-value değerine sahip array e dönüştürülür ve bu sayede iterable olduğu için ngFor ile kullanılabilir.)
 
-percent: Yüzde göstermek içindir. Dili dikkate alır.
+Object Örnek:
 
-slice: Dizi veya metinlerin bir bölümünü kırpıp almakta kullanılır.
+`<div *ngFor="let item of object | keyvalue">`
 
-titlecase: Her kelimenin ilk harfini büyük, diğerlerini küçük gösterir.
+      `{{item.key}}:{{item.value}}`
 
-uppercase: Metnin tümünü büyük harflerle göstermeye yarar.
+`</div>`
+
+Map Örnek:
+
+`<div *ngFor="let item of map | keyvalue">`
+
+      `{{item.key}}:{{item.value}}`
+
+`</div>`
+
+Bu yukarıdaki object ve map ler normalde component içinde şu şekilde tanımlı:
+
+`export class KeyValuePipeComponent {`
+
+  `object: {[key: number]: string} = {2: 'foo', 1: 'bar'};`
+
+  `map = new Map([[2, 'foo'], [1, 'bar']]);`
+
+`}`
+
+Bu şekliyle ngFor gibi iterable değerler kabul eden directive ler ile çalışamadğımız için **keyvalue** pipe ını kullanırız. Bunlar arka planda key-value değerine sahip array objesine dönüşürler. Ve ngFor yapısı artık iterable olan bu arrayleri kullanabilir.
+
+**lowercase:** Metnin tümünü küçük harfe çevirmeye yarar.
+
+Örnek: `{{title | lowercase}}`
+
+**uppercase:** Metnin tümünü büyük harflerle göstermeye yarar.
+
+Örnek:  `{{title | uppercase}} `  
+
+**percent:** Yüzde göstermek içindir. Dili dikkate alır.
+
+Örnek: `{{00.54565 | percent}}`
+
+**slice:** Dizi veya metinlerin bir bölümünü kırpıp almakta kullanılır.
+
+Örnek: {{months | slice:2:6}}  // 9 tane değeri olan bir array in 3 den 6 ya kadar olan aralığını alır
+
+**titlecase:** Her kelimenin ilk harfini büyük, diğerlerini küçük gösterir.
+
+Örnek:
+
 
 Gördüğünüz gibi çok sayıda pipe var; ancak bunlar yetersiz. Kendi pipelarımızı oluşturmamız lazım.
-
-
-PercentPipe
 
