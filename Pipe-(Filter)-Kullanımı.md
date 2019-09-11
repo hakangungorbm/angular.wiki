@@ -14,3 +14,45 @@ app.component.html dosyasını açıp içindekileri aşağıdaki kodla değişti
 `<code>{{  {data: true} | json   }}</code>`
 
 `</pre>`
+
+Angular’ın içinde gelen bip pipe olan json, kendisine verilen (soluna yazılan) değişken veya JavaScript ifadelerini (expression) JSON olarak değerlendirip güzelleştirir (prettify) ve derleyiciye (compiler) iletir. Dolayısıyla bu kod sayfaya şunu yazdıracak:
+
+`{`
+  `"data": true`
+`}`
+
+**Not: Pipe lar | sembolüyle belirtilir.**
+
+Angular 6’yla birlikte gelenlerin listesini aşağıda bulabilirsiniz:
+
+**async:** Observable veya Promiselerin yayınladığı son değeri gösterebilmenizi sağlar.
+
+**currency:** Sayıları para birimi olarak gösterebilmenize olanak verir. Dili dikkate alır.
+
+**date:** Date nesnesi, sayı veya ISO tarih metinlerini çeşitli tarih biçimlerinde gösterebilmenizi sağlar. Dili dikkate alır.
+
+**decimal:** Ondalık göstermede kullanılır. Dili dikkate alır.
+
+**i18nPlural:** Çevirilerde tekil/çoğul gösterimlere yardımcı olur.
+
+**i18nSelect**: Çevirilerde koşula göre gösterim yapabilmeyi sağlar.
+
+json: Yukarıda açıkladığım gibi içerisine verilen değeri json objesi şeklinde gösterir (key-value)
+
+**keyvalue:** Object ve Mapleri ngFor ile dönülebilir hale getirir. (Bu pipe sayesinde iterable olmayan verilerle ngFor kullanabiliriz.)
+
+lowercase: Metnin tümünü küçük harfe çevirmeye yarar.
+
+percent: Yüzde göstermek içindir. Dili dikkate alır.
+
+slice: Dizi veya metinlerin bir bölümünü kırpıp almakta kullanılır.
+
+titlecase: Her kelimenin ilk harfini büyük, diğerlerini küçük gösterir.
+
+uppercase: Metnin tümünü büyük harflerle göstermeye yarar.
+
+Gördüğünüz gibi çok sayıda pipe var; ancak bunlar yetersiz. Kendi pipelarımızı oluşturmamız lazım.
+
+
+PercentPipe
+
