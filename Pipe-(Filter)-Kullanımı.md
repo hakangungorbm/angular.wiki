@@ -25,6 +25,13 @@ Angular’ın içinde gelen bip pipe olan json, kendisine verilen (soluna yazıl
 
 Angular 6’yla birlikte gelenlerin listesini aşağıda bulabilirsiniz:
 
+## Built-in Pipes
+
+Angular birçok built-in pipe ile gelir. Hepsi herhangi bir şablonda kullanım için uygundur.
+
+Bir pipe, verinin görüntülenmesinde ince ayar yapmak için istediğimiz sayıda parametre alabilir.
+
+
 **async:** Observable veya Promiselerin yayınladığı son değeri gösterebilmenizi sağlar.
 
 **currency:** Sayıları para birimi olarak gösterebilmenize olanak verir. Dili dikkate alır.
