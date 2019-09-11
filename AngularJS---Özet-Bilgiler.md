@@ -19,6 +19,14 @@ Dosyalara erişmek için yollar (İmport kullanırken)
 
 şeklinde ekleriz.
 
+## Console Kullanarak Projeyi VSCode IDE sinde Açma
+
+consoledan uygulamamızın bulunduğu dizinde iken:
+
+`code .`
+
+komutunu kullanarak doğrudan bu klasörün Visual Studio Code ide sinde proje olarak açılmasını sağlayabiliriz.
+
 ## Global ve Local CSS Kullanımı
 
 **Global css** dosyamız styles.css dosyasıdır. Bu dosyaya .css kodları yazabilir veya bir başka .css dosyasını import edebiliriz.
