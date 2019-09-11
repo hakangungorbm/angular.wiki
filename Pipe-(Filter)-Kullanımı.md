@@ -27,7 +27,7 @@ Angular 6’yla birlikte gelenlerin listesini aşağıda bulabilirsiniz:
 
 ## Built-in Pipes
 
-Angular birçok built-in pipe ile gelir. Hepsi herhangi bir şablonda kullanım için uygundur.
+Angular birçok built-in pipe ile gelir. Hepsi herhangi bir template (.html) içinde kullanılabilir.
 
 Bir pipe, verinin görüntülenmesinde ince ayar yapmak için istediğimiz sayıda parametre alabilir.
 
