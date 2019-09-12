@@ -28,7 +28,7 @@ Component te şöyle tanımlı bir sınıf var:
 
 HTML dosyamıza bunu şu şekilde bind ederiz:
 
-<img [src]="imageURL" />
+`<img [src]="imageURL" />`
 
 burda component içerisinde tanımlı olan imageURL değeri değiştiğinde HTML elementi olan src nin değeride değişecektir.
 
