@@ -47,6 +47,10 @@ Not: **else** kullanımının **noktalı virgül (;) + else + template adı**  s
 
 Burada da şunu diyoruz. Eğer **products** değişkeninde bir veri varsa h3 tag ı göster. Yok eğer ürün yoksa bu durumda **noProduct** şablonunu görünür yap. Biz bu noProduct şablonunu yukardaki görüldüğü gibi hemen alt satıra yazdığımız gibi **<ng-template> kullanarak tanımlayabiliriz.**
 
+## ng-template
+
+ng-template, Component'ler gibi yeniden kullanılabilir şablonlar oluşturmamızı sağlar. ng-template yapıları sadece çağrıldıkları zaman aktifleşirler. Aksi halde görünmezler.
+
 
 
 ### *ngFor
