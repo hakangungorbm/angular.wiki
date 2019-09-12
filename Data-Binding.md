@@ -20,9 +20,11 @@ Componentin customer objesinin name alani html elemanı içerisinde gösterilir.
 
 Component te şöyle tanımlı bir sınıf var:
 
-export class ornekSinif {
-this.imageURL : "http://pexels.image.jpg"
-}
+`export class ornekSinif {`
+
+`this.imageURL : "http://pexels.image.jpg"`
+
+`}`
 
 HTML dosyamıza bunu şu şekilde bind ederiz:
 
@@ -32,20 +34,21 @@ burda component içerisinde tanımlı olan imageURL değeri değiştiğinde HTML
 
 Aynı şekilde **[] köşeli parantezleri** kullanarak componentede veri gönderebiliriz. Örneğin people isimli bir componente veri göndermek istediğimizde:
 
-@Componet ({
+`@Componet ({`
 
-   selector: 'app-people'
-   template: '<people [person]="title"></people>
-              <button (click)="changeTitle"></button>
-             '   
-})
+   `selector: 'app-people'`
 
-export class PeopleComponent {
-   title: "people uygulamasi"
-   changeTitle() {
-       this.title = "Angular People"
-   }
-}
+   `template: '<people [person]="title"></people>`
+              `<button (click)="changeTitle"></button>`
+             `'   `
+`})`
+
+`export class PeopleComponent {`
+   `title: "people uygulamasi"`
+   `changeTitle() {`
+       `this.title = "Angular People"`
+   `}`
+`}`
 
 
 
