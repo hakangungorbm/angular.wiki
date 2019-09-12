@@ -51,11 +51,11 @@ Bu typescript dosyası içerisine product verimizi tanımlarız.
 
 `export class Product {`
 
-    `id:number,`
+    `id:number;`
 
-    `title:string,`
+    `title:string;`
 
-    `description: string`
+    `description: string;`
     
 `}`
 
