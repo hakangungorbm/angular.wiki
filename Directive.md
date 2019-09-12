@@ -60,7 +60,7 @@ Döngü ile bir diziyi html elemanlarına eklememizi sağlar. Yapmamız gereken 
 
 `</ul>`
 
-componentimizde **items **adında bir dizi olduğunu düşünürsek; bu dizi içinde var olan elemanların isimlerini tek tek listeliyecektir. Yani bildigimiz foreach döngüsü.
+componentimizde **items** adında bir dizi olduğunu düşünürsek; bu dizi içinde var olan elemanların isimlerini tek tek listeliyecektir. Yani bildigimiz foreach döngüsü.
 
 Not: **"let item of items"**  ifadesi ecmascript teki **for-of**  yapısı ile aynı yapıdır.
 
