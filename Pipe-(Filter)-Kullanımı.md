@@ -57,7 +57,40 @@ Angular ile gelen built-in pipe lar aşağıda listelenmiştir:
 
 **i18nPlural:** Çevirilerde tekil/çoğul gösterimlere yardımcı olur.
 
+Örnek:
+
+`@Component({`
+
+  `selector: 'i18n-plural-pipe',`
+
+  `template: `<div>{{ messages.length | i18nPlural: messageMapping }}</div>``
+
+`})`
+`export class I18nPluralPipeComponent {`
+
+  `messages: any[] = ['Message 1'];`
+
+  `messageMapping:`
+
+      `{[k: string]: string} = {'=0': 'No messages.', '=1': 'One message.', 'other': '# messages.'};`
+
+`}`
+
 **i18nSelect**: Çevirilerde koşula göre gösterim yapabilmeyi sağlar.
+
+Örnek:
+
+`@Component(`
+
+    `{selector: 'i18n-select-pipe', template: `<div>{{gender | i18nSelect: inviteMap}} </div>`})`
+
+`export class I18nSelectPipeComponent {`
+
+  `gender: string = 'male';`
+
+  `inviteMap: any = {'male': 'Invite him.', 'female': 'Invite her.', 'other': 'Invite them.'};`
+
+`}`
 
 json: Yukarıda açıkladığım gibi içerisine verilen değeri json objesi şeklinde gösterir (key-value)
 
@@ -111,8 +144,43 @@ Bu şekliyle ngFor gibi iterable değerler kabul eden directive ler ile çalış
 
 **titlecase:** Her kelimenin ilk harfini büyük, diğerlerini küçük gösterir.
 
-Örnek:
+Örnek:  `{{somestring | titlecase}} ` 
 
 
 Gördüğünüz gibi çok sayıda pipe var; ancak bunlar yetersiz. Kendi pipelarımızı oluşturmamız lazım.
 
+Custom Pipe Oluşturma
+
+Kendi pipe ımızı oluştururken console dan projenin src klasörüne gelir ve orada
+
+`ng g pipe pluck`
+
+komutunu kullanarak yeni bir pipe oluşturabiliriz.
+
+oluşan **pluck.pipe.ts** dosyasınının içeriği şu şekildedir.
+
+`import { Pipe, PipeTransform } from '@angular/core';`
+
+`@Pipe({`
+
+  `name: 'pluck'`
+
+`})`
+
+`export class PluckPipe implements PipeTransform {`
+
+  `transform(value: any, key: string): any {`
+
+    `return value == null ? undefined : value[key];`
+
+  `}`
+
+`}`
+
+Kodumuzu açıklarsak:
+
+* PluckPipe isimli sınıf (class) oluşturulmuş ve bu sınıf üzerinde kullanılan @Pipe dekoratörü sayesinde pluck isimiyle çağırılabilir bir pipe haline getirilmiş.
+
+* PipeTransform arayüzünün (interface) gereği olan transform metodu, sınıfımızda tanımlanmış durumda.
+
+* Bu metod **value** ve **key** isimli iki parametre alıyor. **İlki pipea geçirilen değer,** ikincisi ise pipea verilebilen parametre.
