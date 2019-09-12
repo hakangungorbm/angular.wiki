@@ -11,11 +11,11 @@ Dosyalara erişmek için yollar (İmport kullanırken)
 
 Örnek: 
 
-**import { ProductComponent } from './product/product.component';**
+**@import { ProductComponent } from './product/product.component';**
 
 Örnek: CSS dosyası içine bootsrap ı import ederken
 
-`import "~bootstrap/dist/css/bootstrap.min.css";`
+`@import "~bootstrap/dist/css/bootstrap.min.css";`
 
 şeklinde ekleriz.
 
@@ -31,7 +31,16 @@ komutunu kullanarak doğrudan bu klasörün Visual Studio Code ide sinde proje o
 
 **Global css** dosyamız styles.css dosyasıdır. Bu dosyaya .css kodları yazabilir veya bir başka .css dosyasını import edebiliriz.
 
-`import "~bootstrap/dist/css/bootstrap.min.css";`
+**bootstrap, font-awesome** gibi css dosyalarini bu dosyamiza import ederiz.
+
+Twitter Bootstrapi projemizde kullanmak icin once npm uzerinden install ediyoruz:
+
+`npm install bootstrap`
+`npm install font-awesome`
+
+Bu sayede projemize yuklendiler. Sonrasinda
+
+`@import "~bootstrap/dist/css/bootstrap.min.css";`
 
 kodu yardimiyla **styles.css** dosyamiza bootstrap.min.css dosyamizi import ettik.
 
