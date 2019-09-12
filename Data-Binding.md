@@ -30,7 +30,7 @@ HTML dosyamıza bunu şu şekilde bind ederiz:
 
 burda component içerisinde tanımlı olan imageURL değeri değiştiğinde HTML elementi olan src nin değeride değişecektir.
 
-Aynı şekilde [] köşeli parantezleri kullanarak component ede veri gönderebiliriz. Örneğin people isimli bir componente veri göndermek istediğimizde:
+Aynı şekilde **[] köşeli parantezleri** kullanarak componentede veri gönderebiliriz. Örneğin people isimli bir componente veri göndermek istediğimizde:
 
 @Componet ({
 
@@ -50,7 +50,7 @@ export class PeopleComponent {
 
 
 
-HTML elemanı property'sini component üzerindeki bir değere set etmektir. Yukarıdaki kod da: onay formundaki tüm kontroller sağlanmadıysa butonun disabled olması gerektiğini ifade ediyor ve bunu da butonun disabled property sine Component'in onayForm.valid değerini bind ederek sağlıyor.
+HTML elemanı property'sini component üzerindeki bir değere set etmektir. Yukarıdaki kod da: onay formundaki tüm kontroller sağlanmadıysa butonun disabled olması gerektiğini ifade ediyor ve bunu da butonun disabled property sine Component'in **onayForm.valid** değerini bind ederek sağlıyor.
 
 ## 3) Event Binding
 
