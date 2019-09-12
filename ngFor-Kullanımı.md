@@ -1,6 +1,4 @@
-### *ngFor
-
-Döngü ile bir diziyi html elemanlarına eklememizi sağlar. Yapmamız gereken tek şey hangi dizinin kullanılacağını söylemek.
+*ngFor döngü yaparak bir diziyi html elemanlarına eklememizi sağlar. Yapmamız gereken tek şey hangi dizinin kullanılacağını söylemek.
 
 Örnek kullanımı :
 
