@@ -47,10 +47,80 @@ Not: **else** kullanımının **noktalı virgül (;) + else + template adı**  s
 
 Burada da şunu diyoruz. Eğer **products** değişkeninde bir veri varsa h3 tag ı göster. Yok eğer ürün yoksa bu durumda **noProduct** şablonunu görünür yap. Biz bu noProduct şablonunu yukardaki görüldüğü gibi hemen alt satıra yazdığımız gibi **<ng-template> kullanarak tanımlayabiliriz.**
 
-## ng-template
+### ng-template
 
-ng-template, Component'ler gibi yeniden kullanılabilir şablonlar oluşturmamızı sağlar. ng-template yapıları sadece çağrıldıkları zaman aktifleşirler. Aksi halde görünmezler.
+ng-template, Component'ler gibi yeniden kullanılabilir şablonlar oluşturmamızı sağlar.  Ayrıca <ng-template> HTML’deki <template> elemanına benzer.
 
+HTML de template yapılar biz çağırmadıkça sayfada görünmez fakat DOM'a yansırlar.
+
+Angular da ise template yapıları biz sayfaya çağırmadıkça veya koşul gerçekleşmedikçe görünmezler. Ayrıca DOM'a da yansımazlar.
+
+Örnek:
+
+`<ng-template>Burasi bir templatedir</ng-template>  // Bu template Angular tarafindan DOM'a basilmayacaktir.`
+
+Aşağıda, **#tmpl1** dom elemanının referansıdır. *ngTemplateOutlet directive’i tarafından çağırılarak sayfaya basılır:
+
+`<ng-template #tmpl1>`
+
+  `Burası bir Template'dir.`
+
+`</ng-template>`
+
+`<ng-container *ngTemplateOutlet="tmpl1"></ng-container>`
+
+<ng-template>‘in **Loading gösterme amaçlı kullanılmasına** bazı projelerde denk gelebilirsiniz:
+
+`<div class="items" *ngIf="items else loading">`
+
+  `...`
+
+`</div>`
+
+`<ng-template #loading>`
+
+  `<div>Yükleniyor...</div>`
+
+`</ng-template>`
+
+### ng-container
+
+Az önce bahsettiğimiz **ng-template** sayfaya koşul gerçekleştiğinde yansımasına rağmen **ng-container** her daim sayfaya basılır, sayfaya basmak için herhangi bir koşula gerek yoktur. Fakat DOM’a ekstra bir düğüm eklemeden sadece kendi içeriğini sayfaya basar.
+
+Örnek:
+
+`<ng-container>`
+
+    `Bu yazısı sayfaya basılacaktır.`
+
+`</ng-container>`
+
+Yeni Bir örnek daha:
+
+Aşağıdaki örnek, items değişkeninin dolu olduğunu düşünürsek, ng-container‘ı anlamak için gayet güzel olacak:
+
+`<table>`
+
+  `<tbody>`
+
+    `<ng-container *ngFor="let item of items">`
+
+    `<tr *ngIf="item">`
+
+      `<td></td>`
+
+    `</tr>`
+
+    `</ng-container>`
+
+  `</tbody>`
+
+`</table>`
+
+
+### ng-content
+
+Component’lerinizin içine component, HTML element vb. şeyleri taşımak için **<ng-content>** kullanılır.
 
 
 ### *ngFor
