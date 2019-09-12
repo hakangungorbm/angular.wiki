@@ -1,0 +1,1 @@
+Observe dediğimiz yapılar bir değerin değişip değişmediğinin izlenmesi ve değiştiği zaman da o değişikliğe göre bir aksiyon almak üzerine kurulur.
