@@ -7,8 +7,11 @@ Sebebi: prod için projemizi webpack kullanarak derliyorsak, bu hatayı alırız
 Hataya Sebep Olan Component:
 
 `@Component({`
+
 	`selector: "eyc-time-control",`
+
 	`template: require("./timeControl.component.html")`
+
 `})`
 
 Olması Gereken Şekli:
